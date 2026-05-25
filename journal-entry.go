@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2014 Peter Lemenkov <lemenkov@gmail.com>
 
-package main
+package journal
 
 import (
 	"fmt"

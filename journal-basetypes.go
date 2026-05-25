@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2014 Peter Lemenkov <lemenkov@gmail.com>
 
-package main
+package journal
 
 // SDID128 represents a 128-bit systemd identifier (file_id, machine_id, boot_id, seqnum_id).
 type SDID128 [16]byte
