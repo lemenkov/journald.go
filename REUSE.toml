@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: © 2026 Peter Lemenkov
+# SPDX-License-Identifier: CC0-1.0
+
+version = 1
+SPDX-PackageName = "journal.go"
+SPDX-PackageSupplier = "Peter Lemenkov <lemenkov@gmail.com>"
+SPDX-PackageDownloadLocation = "https://github.com/lemenkov/journald.go"
+
+[[annotations]]
+path = ["test/empty.journal", "test/system0001.journal", "go.sum"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Peter Lemenkov <lemenkov@gmail.com>"
+SPDX-License-Identifier = "CC0-1.0"

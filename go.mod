@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: © 2026 Peter Lemenkov
 // SPDX-License-Identifier: CC0-1.0
 
 module github.com/lemenkov/journald.go
